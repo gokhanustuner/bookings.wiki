@@ -212,4 +212,4 @@ curl --location --request POST 'http://localhost:8080/bookings/1'
 }
 ```
 
-Despite the chaotic process, everybody can do bookings.
+Despite the chaotic process, everybody could do their bookings.
