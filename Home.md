@@ -1,4 +1,7 @@
 In this Wiki documentation, all requests, responses, and alternative use cases are shared.
 
-To begin with requests and responses, please go to the [Block Endpoints](https://github.com/gokhanustuner/bookings/wiki/Block-Endpoints) page.
+Please examine the links below:
+* [Booking Endpoints](https://github.com/gokhanustuner/bookings/wiki/Booking-Endpoints)
+* [Block Endpoints](https://github.com/gokhanustuner/bookings/wiki/Block-Endpoints)
+* [Sample Scenarios](https://github.com/gokhanustuner/bookings/wiki/Sample-Scenarios)
 
