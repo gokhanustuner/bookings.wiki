@@ -35,6 +35,9 @@ curl --location 'http://localhost:8080/bookings' \
 
 * **endDate (Required):** A string formatted with `yyyy-MM-dd` format.
 
+### Path Variables
+* **bookingId (Required):** A numeric value.
+
 ```sh
 curl --location --request PUT 'http://localhost:8080/bookings/1' \
 --header 'Content-Type: application/json' \
