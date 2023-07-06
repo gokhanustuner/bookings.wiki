@@ -191,7 +191,7 @@ curl --location --request POST 'http://localhost:8080/bookings/2'
 }
 ```
 
-This was a new derived from the cancelled booking. However, the period and the property were all the same!
+This was a new booking, which was derived from the cancelled booking. However, the period and the property were all the same!
 
 Then Mr. Joe recreates his booking.
 
